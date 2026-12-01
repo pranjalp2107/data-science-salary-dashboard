@@ -38,6 +38,7 @@ The dataset used for this project contains data-related job information from 202
 ## Dashboard Build
 
 ### 📊 Charts
+![Data Science Salary Dashboard](jobchart.png)
 
 #### Data Science Job Salaries
 
