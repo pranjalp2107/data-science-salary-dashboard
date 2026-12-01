@@ -67,7 +67,7 @@ Salary Dashboard Title
 🔢 Formula Purpose: This formula populates the table below, which gives us a list of unique job schedule types.
 🍽️ Background Table
 
-![Data Science Salary Dashboard](jobtitle.png)
+![Data Science Salary Dashboard](schedule.png)
 
 📉 Dashboard Implementation:
 
