@@ -93,10 +93,3 @@ Through this dashboard, I explored how salary data can be organized, analyzed, a
 
 This project is one of the steps in my journey toward becoming a Data Analyst.
 
-## Acknowledgment
-
-This project was inspired by Luke Barousse's Excel for Data Analytics course.
-
-The project concept and dataset are based on his educational material. This dashboard represents my implementation and practice as I continue developing my Data Analytics skills.
-
-Course: [Excel for Data Analytics – Luke Barousse](https://github.com/lukebarousse/Excel_Data_Analytics_Course)
