@@ -1,27 +1,44 @@
+📊 Data Science Job Salary Dashboard | Excel
 
-dashboard.mp4
+📌 Overview
 
-Introduction
-This data jobs salary dashboard was created to help job seekers investigate salaries for their desired jobs and ensure they are being adequately compensated.
+An interactive Excel dashboard designed to explore and analyze data science job salaries across different job titles, countries, and employment types.
 
-The data is from my Excel course, which provides a foundation in analyzing data using this powerful tool. The data contains detailed information on job titles, salaries, locations, and essential skills that are presented here.
+This project was completed as part of Luke Barousse's Excel for Data Analytics Course.
 
-Dashboard File
-My final dashboard is in 1_Salary_Dashboard.xlsx.
+🎯 Project Objectives
 
-Excel Skills Used
-The following Excel skills were utilized for analysis:
+Analyze salary trends across data science job roles.
 
-📉 Charts
-🧮 Formulas and Functions
-❎ Data Validation
-Data Jobs Dataset
-The dataset used for this project contains real-world data science job information from 2023. The dataset is available via my Excel course, which provides a foundation for analyzing data using Excel. It includes detailed information on:
+Compare median salaries across different positions.
 
-👨‍💼 Job titles
-💰 Salaries
-📍 Locations
-🛠️ Skills
+Explore salary differences by country.
+
+Understand salary variations by employment type.
+
+Build an interactive dashboard using Excel.
+
+🛠️ Tools & Skills
+
+Microsoft Excel
+
+Data Cleaning
+
+Excel Tables
+
+Pivot Tables
+
+Pivot Charts
+
+Excel Formulas
+
+Median Salary Calculations
+
+Interactive Slicers
+
+Data Visualization
+
+Dashboard Design
 Dashboard Build
 📉 Charts
 📊 Data Science Job Salaries - Bar Chart
