@@ -1,5 +1,7 @@
 # 📊 Excel Salary Dashboard
-![Data Science Salary Dashboard](dashboard.mp4)
+## 🎥 Dashboard Demo
+
+[▶ Watch Salary Dashboard Demo](dashboard.mp4)
 ## 🎥 Dashboard Demo
 
 
