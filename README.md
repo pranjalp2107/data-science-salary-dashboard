@@ -1,4 +1,5 @@
 # 📊 Excel Salary Dashboard
+![Data Science Salary Dashboard](dashboard.mp4)
 
 
 ## 📌 Introduction
