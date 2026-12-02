@@ -1,6 +1,5 @@
 # 📊 Excel Salary Dashboard
 
-![Data Science Salary Dashboard](jobchart.png)
 
 ## 📌 Introduction
 
@@ -12,7 +11,7 @@ The goal was to use Microsoft Excel to analyze salary data, identify trends, and
 
 ### 📁 Dashboard File
 
-[Download the Salary Dashboard](1_Salary_Dashboard.xlsx)
+[Download the Salary Dashboard](Salary_Dashboard.xlsx)
 
 ## 🛠️ Excel Skills Used
 
@@ -43,8 +42,7 @@ It includes detailed information about:
 ## 1. 📉 Charts
 
 ### A. Data Science Job Salaries – Bar Chart
-
-![Salary Dashboard Chart 1](https://github.com/lukebarousse/Excel_Data_Analytics_Course/raw/main/0_Resources/Images/1_Salary_Dashboard_Chart1.png)
+![Data Science Salary Dashboard](jobchart.png)
 
 **Excel Features:**
 - Used Excel's bar chart functionality.
@@ -108,12 +106,12 @@ It includes detailed information about:
 This formula populates the background table with median salary values for different job titles based on the selected filters.
 
 ### Background Table
-
-![Salary Dashboard Background Table](https://github.com/lukebarousse/Excel_Data_Analytics_Course/raw/main/0_Resources/Images/1_Salary_Dashboard_Screenshot1.png)
+![Data Science Salary Dashboard](mediansalary.png)
 
 ### Dashboard Implementation
 
-![Salary Dashboard Job Title](https://github.com/lukebarousse/Excel_Data_Analytics_Course/raw/main/0_Resources/Images/1_Salary_Dashboard_Job_Title.png)
+![Data Science Salary Dashboard](jobtitle.png)
+
 
 ### B. Count of Job Schedule Type
 
@@ -140,11 +138,11 @@ This formula generates a filtered list of unique job schedule types to populate 
 
 ### Background Table
 
-![Salary Dashboard Type Background Table](https://github.com/lukebarousse/Excel_Data_Analytics_Course/raw/main/0_Resources/Images/1_Salary_Dashboard_Screenshot2.png)
+![Data Science Salary Dashboard](schedule.png)
 
 ### Dashboard Implementation
 
-![Salary Dashboard Type](https://github.com/lukebarousse/Excel_Data_Analytics_Course/raw/main/0_Resources/Images/1_Salary_Dashboard_Type.png)
+![Data Science Salary Dashboard](type.png)
 
 ---
 
@@ -183,13 +181,6 @@ This project was an important step in strengthening my Excel and data analytics 
 
 ---
 
-## 🙌 Acknowledgements
-
-Special thanks to **Luke Barousse** for his Excel for Data Analytics Course and the learning resources.
-
-Course Repository:
-
-https://github.com/lukebarousse/Excel_Data_Analytics_Course
 
 ## 👩‍💻 Author
 
