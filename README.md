@@ -149,7 +149,7 @@ This formula generates a filtered list of unique job schedule types to populate 
 
 ---
 
-## 3. ❎ Data Validation
+## 3. Data Validation
 
 ### Filtered Lists
 
