@@ -1,17 +1,7 @@
+# 📊 Excel Salary Dashboard
 
 
 https://github.com/user-attachments/assets/002f0c4d-ebf3-4dd4-af24-b649364f6c9a
-
-# 📊 Excel Salary Dashboard
-## 🎥 Dashboard Demo
-
-[▶ Watch Salary Dashboard Demo](dashboard.mp4)
-
-
-
-
-
-
 
 
 ## 📌 Introduction
@@ -72,7 +62,7 @@ It includes detailed information about:
 
 ### B. Country Median Salaries – Map Chart
 
-![Country Median Salary Map](https://github.com/lukebarousse/Excel_Data_Analytics_Course/raw/main/0_Resources/Images/1_Salary_Dashboard_Country_Map.gif)
+https://github.com/user-attachments/assets/cb9454fa-f839-48a6-baf8-1f0533f31ddc
 
 **Excel Features:**
 - Used Excel's Map Chart functionality.
@@ -178,9 +168,8 @@ Data Validation was used to create dropdown lists for:
 
 ### Data Validation Demonstration
 
-![Salary Dashboard Data Validation](https://github.com/lukebarousse/Excel_Data_Analytics_Course/raw/main/0_Resources/Images/1_Salary_Dashboard_Data_Validation.gif)
+https://github.com/user-attachments/assets/32d55b36-bf19-45c6-b958-dd8697052146
 
----
 
 # 🎯 Conclusion
 
@@ -193,12 +182,3 @@ I gained practical experience in using formulas, functions, charts, and data val
 This project was an important step in strengthening my Excel and data analytics skills.
 
 ---
-
-
-## 👩‍💻 Author
-
-**Pranjal Pardeshi**
-
-Aspiring Data Analyst | Learning Excel, Python, SQL & Power BI
-
-GitHub: https://github.com/pranjalp2107
