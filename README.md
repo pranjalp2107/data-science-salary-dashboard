@@ -1,8 +1,17 @@
+
+
+https://github.com/user-attachments/assets/002f0c4d-ebf3-4dd4-af24-b649364f6c9a
+
 # 📊 Excel Salary Dashboard
 ## 🎥 Dashboard Demo
 
 [▶ Watch Salary Dashboard Demo](dashboard.mp4)
-## 🎥 Dashboard Demo
+
+
+
+
+
+
 
 
 ## 📌 Introduction
