@@ -2,8 +2,6 @@
 ![Data Science Salary Dashboard](dashboard.gif)
 ## 🎥 Dashboard Demo
 
-![Salary Dashboard Demo](dashboard.gif)
-
 
 ## 📌 Introduction
 
